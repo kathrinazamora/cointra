@@ -1,6 +1,6 @@
 # CoinTra
 
-**A full-stack personal finance web app for tracking income, expenses, budgets and accounts.**
+**A full-stack budgeting platform with a financial dashboard, income and expense tracking, monthly budgets and printable reports.**
 
 CoinTra helps users manage their money in one place. Users can organize spending into categories, set monthly budgets, record income and expenses across multiple accounts, and export their records. Budget limits are enforced automatically, and every change is recorded in an activity history.
 
@@ -53,9 +53,9 @@ Every API endpoint requires a logged-in session and only returns the current use
 
 I worked on this team project as the **Full-Stack Developer** and led the team as **Project Manager**.
 
-- Developed a dashboard summarizing income, expenses, and spending by category.
-- Co-built the PHP/MySQL backend for recording and managing each user's income and expense records.
-- Implemented PDF export of financial statements for users to download.
+- Built **income and expense dashboards** with category breakdowns, helping users see where their money goes.
+- Co-built the **PHP and MySQL backend**, with CRUD operations for recording and managing each user's income and expenses.
+- Implemented **monthly transaction reports** that users can export as CSV or save as PDF.
 
 ## Tech Stack
 
@@ -98,7 +98,7 @@ CoinTra/
 
 1. Clone the repository into your web server folder (for Laragon, `C:\laragon\www`):
    ```bash
-   git clone https://github.com/kathdzamora/cointra.git
+   git clone https://github.com/kathrinazamora/cointra.git
    ```
 2. Create a MySQL database named `cointra` and import `database_schema.sql` (for example, through phpMyAdmin or HeidiSQL).
 3. If your MySQL login is not `root` with no password, update the settings in `config/Database.php`.
@@ -122,4 +122,4 @@ CoinTra was built as a team project for a web development course (September – 
 ## Author
 
 **Kathrina Marhiel Zamora** · BS Information Technology, Pampanga State University
-GitHub: [@kathdzamora](https://github.com/kathdzamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathdzamora](https://www.linkedin.com/in/kathdzamora)
+GitHub: [@kathrinazamora](https://github.com/kathrinazamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathrinazamora](https://www.linkedin.com/in/kathrinazamora)
